@@ -1,0 +1,60 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(go build ./...)",
+      "Bash(go test ./...)",
+      "Bash(go test -run * ./...)",
+      "Bash(go test -bench=* ./...)",
+      "Bash(go vet ./...)",
+      "Bash(go mod tidy)",
+      "Bash(go generate ./...)",
+      "Bash(golangci-lint run *)",
+      "Bash(buf generate)",
+      "Bash(make *)",
+      "Bash(git status)",
+      "Bash(git diff *)",
+      "Bash(git log *)",
+      "Bash(git show *)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(git branch *)",
+      "Bash(git checkout *)",
+      "Bash(git fetch *)",
+      "Bash(git pull)",
+      "Bash(mkdir -p *)"
+    ],
+    "deny": [
+      "Edit(*.pb.go)",
+      "Edit(go.sum)",
+      "Read(.env*)",
+      "Read(**/secrets/**)"
+    ]
+  },
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [{
+          "type": "command",
+          "command": "echo \"Branch: $(git branch --show-current 2>/dev/null) | Dirty: $(git status --short 2>/dev/null | wc -l | tr -d ' ') files | Last: $(git log --oneline -1 2>/dev/null)\""
+        }]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Edit",
+        "hooks": [{
+          "type": "command",
+          "command": "FILE=$(echo \"$CLAUDE_TOOL_INPUT\" | jq -r '.file_path // empty'); [[ \"$FILE\" == *.go ]] && (goimports -w \"$FILE\" 2>/dev/null || gofmt -w \"$FILE\") || true"
+        }]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [{
+          "type": "command",
+          "command": "which notify-send && notify-send 'Claude Code' 'Task done' 2>/dev/null || true"
+        }]
+      }
+    ]
+  }
+}
