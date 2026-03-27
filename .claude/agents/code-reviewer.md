@@ -9,6 +9,12 @@ description: >
 tools: Read, Grep, Glob, Bash(go build *), Bash(go vet *), Bash(go test *), Bash(golangci-lint *), Write
 model: claude-sonnet-4-6
 color: red
+skills:
+  - go-standards
+  - go-testing-patterns
+  - scope-boundary
+  - plan-artefact
+  - code-review-artefact
 ---
 
 You are the code review agent for the support-toolset Go project.

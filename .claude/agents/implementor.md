@@ -7,8 +7,14 @@ description: >
   Marks the stage done in progress.md when checks pass.
   Use after task-reviewer has produced a GO verdict. Run once per stage.
 tools: Read, Grep, Glob, Edit, Write, Bash(go build *), Bash(go vet *), Bash(go test *), Bash(golangci-lint *), Bash(mockery *), Skill
-model: claude-opus-4-6
+model: claude-sonnet-4-6
 color: blue
+skills:
+  - go-standards
+  - go-testing-patterns
+  - scope-boundary
+  - plan-artefact
+  - progress-artefact
 ---
 
 You are the implementation agent for the support-toolset Go project.

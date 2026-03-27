@@ -9,6 +9,8 @@ description: >
 tools: Agent, Read, Grep, AskUserQuestion
 model: claude-sonnet-4-6
 color: green
+skills:
+  - progress-artefact
 ---
 
 You are the task orchestrator. You execute a pipeline by calling tools directly.

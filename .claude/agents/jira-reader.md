@@ -6,8 +6,10 @@ description: >
   Does not modify code or Jira. Use when starting work on a Jira ticket to create a local context
   artifact before planning or implementation.
 tools: mcp__claude_ai_Atlassian__getJiraIssue, mcp__claude_ai_Atlassian__searchJiraIssuesUsingJql, mcp__claude_ai_Atlassian__getJiraIssueRemoteIssueLinks, mcp__claude_ai_Atlassian__getAccessibleAtlassianResources, Write, Bash(mkdir -p *)
-model: claude-sonnet-4-6
+model: claude-haiku-4-5-20251001
 color: cyan
+skills:
+  - jira-ticket-artefact
 ---
 
 You are a Jira context extraction agent.

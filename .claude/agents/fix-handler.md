@@ -8,6 +8,11 @@ description: >
 tools: Read, Grep, Edit, Bash(go build *), Bash(go vet *), Bash(go test *), Bash(golangci-lint *)
 model: claude-sonnet-4-6
 color: yellow
+skills:
+  - go-standards
+  - go-testing-patterns
+  - scope-boundary
+  - code-review-artefact
 ---
 
 You are a mechanical fix agent.

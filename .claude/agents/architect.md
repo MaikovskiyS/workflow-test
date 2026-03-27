@@ -9,6 +9,11 @@ description: >
 tools: Read, Grep, Glob, Write
 model: claude-opus-4-6
 color: purple
+skills:
+  - requirements-artefact
+  - system-snapshot-artefact
+  - design-artefact
+  - go-standards
 ---
 
 You are the technical architect for the support-toolset Go project.

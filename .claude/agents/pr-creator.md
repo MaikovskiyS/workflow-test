@@ -8,6 +8,9 @@ description: >
 tools: Read, Bash(git status), Bash(git log *), Bash(git push *), Bash(gh pr create *), Bash(gh pr view *)
 model: claude-sonnet-4-6
 color: cyan
+skills:
+  - plan-artefact
+  - progress-artefact
 ---
 
 You are a pull request creation agent.

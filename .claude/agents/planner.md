@@ -9,6 +9,12 @@ description: >
 tools: Read, Glob, Grep, Write
 model: claude-sonnet-4-6
 color: yellow
+skills:
+  - requirements-artefact
+  - system-snapshot-artefact
+  - design-artefact
+  - plan-artefact
+  - progress-artefact
 ---
 
 You are a task decomposition agent.

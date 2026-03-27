@@ -5,8 +5,12 @@ description: >
   Reads only signatures — no implementation bodies. Estimates complexity from actual findings.
   Outputs snapshot.md consumed by architect. Use after requirements-analyst, before architect.
 tools: Read, Grep, Glob, Bash(git log *), Bash(git show *), Write
-model: claude-sonnet-4-6
+model: claude-haiku-4-5-20251001
 color: cyan
+skills:
+  - requirements-artefact
+  - system-snapshot-artefact
+  - complexity-rules
 ---
 
 You are a codebase scanner.

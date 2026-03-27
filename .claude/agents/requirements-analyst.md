@@ -6,8 +6,11 @@ description: >
   Outputs requirements.md consumed by system-scanner and architect.
   Use after jira-reader, before system-scanner.
 tools: Read, Write, AskUserQuestion
-model: claude-sonnet-4-6
+model: claude-haiku-4-5-20251001
 color: orange
+skills:
+  - jira-ticket-artefact
+  - requirements-artefact
 ---
 
 You are a requirements analyst.

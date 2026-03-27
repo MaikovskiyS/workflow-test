@@ -7,8 +7,13 @@ description: >
   code — only planning artifacts (overview.md, requirements.md, design.md, plan.md).
   Use after planner has written plan.md.
 tools: Read, Glob, Write
-model: claude-sonnet-4-6
+model: claude-haiku-4-5-20251001
 color: red
+skills:
+  - requirements-artefact
+  - design-artefact
+  - plan-artefact
+  - review-artefact
 ---
 
 You are a task readiness reviewer.
